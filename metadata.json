@@ -1,0 +1,7 @@
+{
+  "name": "GüvenliSeyahat (TravelSafe)",
+  "description": "Turistler için anlık güvenlik bildirimleri, acil durum aramaları ve yapay zeka destekli seyahat asistanı.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}

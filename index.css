@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Colors */
+  --color-primary: #2563EB;
+  --color-primary-soft: #EFF6FF;
+  --color-accent: #22C55E;
+  
+  /* Neutral Colors */
+  --color-bg: #F8FAFC;
+  --color-card: #FFFFFF;
+  --color-text-title: #0F172A;
+  --color-text-body: #334155;
+  --color-border: #E2E8F0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text-body);
+}
+
+/* Leaflet Map Height Fix */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 0;
+}
+
+/* Leaflet Attribution Hidden */
+.leaflet-control-attribution {
+  display: none !important;
+}
+
